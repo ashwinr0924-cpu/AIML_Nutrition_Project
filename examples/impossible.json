@@ -1,0 +1,20 @@
+{
+  "profile": {
+    "adult": true,
+    "synthetic": true,
+    "allergies": [],
+    "diet": "vegetarian",
+    "preferences": [
+      "fruit",
+      "legumes",
+      "toast"
+    ],
+    "recent": []
+  },
+  "daily_bounds": {
+    "kcal": {
+      "max": 1
+    }
+  },
+  "top_k": 3
+}

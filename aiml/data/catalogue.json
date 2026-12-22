@@ -1,0 +1,733 @@
+{
+  "synthetic": false,
+  "version": "USDA-SR-Legacy-2018-04",
+  "ingredients": {
+    "oats": {
+      "name": "Dry oats",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 379.0,
+        "protein_g": 13.15,
+        "carbs_g": 67.7,
+        "fat_g": 6.52
+      },
+      "source_id": "FDC:173904",
+      "evidence_id": "identity-only:FDC:173904",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "banana": {
+      "name": "Banana",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 89.0,
+        "protein_g": 1.09,
+        "carbs_g": 22.84,
+        "fat_g": 0.33
+      },
+      "source_id": "FDC:173944",
+      "evidence_id": "identity-only:FDC:173944",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "apple": {
+      "name": "Apple with skin",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 52.0,
+        "protein_g": 0.26,
+        "carbs_g": 13.81,
+        "fat_g": 0.17
+      },
+      "source_id": "FDC:171688",
+      "evidence_id": "identity-only:FDC:171688",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "rice": {
+      "name": "Cooked rice",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 130.0,
+        "protein_g": 2.69,
+        "carbs_g": 28.17,
+        "fat_g": 0.28
+      },
+      "source_id": "FDC:168878",
+      "evidence_id": "identity-only:FDC:168878",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "dal": {
+      "name": "Cooked lentils",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 116.0,
+        "protein_g": 9.02,
+        "carbs_g": 20.13,
+        "fat_g": 0.38
+      },
+      "source_id": "FDC:172421",
+      "evidence_id": "identity-only:FDC:172421",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "chana": {
+      "name": "Cooked chickpeas",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 164.0,
+        "protein_g": 8.86,
+        "carbs_g": 27.42,
+        "fat_g": 2.59
+      },
+      "source_id": "FDC:173757",
+      "evidence_id": "identity-only:FDC:173757",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "veg": {
+      "name": "Boiled carrots",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 35.0,
+        "protein_g": 0.76,
+        "carbs_g": 8.22,
+        "fat_g": 0.18
+      },
+      "source_id": "FDC:170394",
+      "evidence_id": "identity-only:FDC:170394",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "oil": {
+      "name": "Olive oil",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 884.0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0
+      },
+      "source_id": "FDC:171413",
+      "evidence_id": "identity-only:FDC:171413",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "millet": {
+      "name": "Cooked millet",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 119.0,
+        "protein_g": 3.51,
+        "carbs_g": 23.67,
+        "fat_g": 1.0
+      },
+      "source_id": "FDC:168871",
+      "evidence_id": "identity-only:FDC:168871",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "curd": {
+      "name": "Plain curd",
+      "checked": true,
+      "diet": "vegetarian",
+      "per_100g": {
+        "kcal": 61.0,
+        "protein_g": 3.47,
+        "carbs_g": 4.66,
+        "fat_g": 3.25
+      },
+      "source_id": "FDC:171284",
+      "evidence_id": "identity-only:FDC:171284",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "contains",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "cottage": {
+      "name": "Cottage cheese",
+      "checked": true,
+      "diet": "vegetarian",
+      "per_100g": {
+        "kcal": 98.0,
+        "protein_g": 11.12,
+        "carbs_g": 3.38,
+        "fat_g": 4.3
+      },
+      "source_id": "FDC:172179",
+      "evidence_id": "identity-only:FDC:172179",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "contains",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "nuts": {
+      "name": "Peanuts",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 567.0,
+        "protein_g": 25.8,
+        "carbs_g": 16.13,
+        "fat_g": 49.24
+      },
+      "source_id": "FDC:172430",
+      "evidence_id": "identity-only:FDC:172430",
+      "allergens": {
+        "peanut": "contains",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "tofu": {
+      "name": "Tofu",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 144.0,
+        "protein_g": 17.27,
+        "carbs_g": 2.78,
+        "fat_g": 8.72
+      },
+      "source_id": "FDC:172475",
+      "evidence_id": "identity-only:FDC:172475",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "contains",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "bread": {
+      "name": "Wheat bread",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 306.0,
+        "protein_g": 16.27,
+        "carbs_g": 51.16,
+        "fat_g": 4.07
+      },
+      "source_id": "FDC:172689",
+      "evidence_id": "identity-only:FDC:172689",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "contains",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "egg": {
+      "name": "Boiled egg",
+      "checked": true,
+      "diet": "vegetarian",
+      "per_100g": {
+        "kcal": 155.0,
+        "protein_g": 12.58,
+        "carbs_g": 1.12,
+        "fat_g": 10.61
+      },
+      "source_id": "FDC:173424",
+      "evidence_id": "identity-only:FDC:173424",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "contains",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "chicken": {
+      "name": "Roasted chicken breast",
+      "checked": true,
+      "diet": "omnivore",
+      "per_100g": {
+        "kcal": 165.0,
+        "protein_g": 31.02,
+        "carbs_g": 0.0,
+        "fat_g": 3.57
+      },
+      "source_id": "FDC:171477",
+      "evidence_id": "identity-only:FDC:171477",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "spice": {
+      "name": "Ground turmeric",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 312.0,
+        "protein_g": 9.68,
+        "carbs_g": 67.14,
+        "fat_g": 3.25
+      },
+      "source_id": "FDC:172231",
+      "evidence_id": "identity-only:FDC:172231",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "sauce": {
+      "name": "Tahini",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 595.0,
+        "protein_g": 17.0,
+        "carbs_g": 21.19,
+        "fat_g": 53.76
+      },
+      "source_id": "FDC:170189",
+      "evidence_id": "identity-only:FDC:170189",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "contains",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    },
+    "apricot": {
+      "name": "Fresh apricots",
+      "checked": true,
+      "diet": "vegan",
+      "per_100g": {
+        "kcal": 48.0,
+        "protein_g": 1.4,
+        "carbs_g": 11.12,
+        "fat_g": 0.39
+      },
+      "source_id": "FDC:171697",
+      "evidence_id": "identity-only:FDC:171697",
+      "allergens": {
+        "peanut": "unknown",
+        "milk": "unknown",
+        "soy": "unknown",
+        "egg": "unknown",
+        "tree_nut": "unknown",
+        "sesame": "unknown",
+        "wheat": "unknown",
+        "fish": "unknown",
+        "shellfish": "unknown",
+        "mustard": "unknown"
+      }
+    }
+  },
+  "meals": {
+    "oat_bowl": {
+      "name": "Banana oats",
+      "slot": "breakfast",
+      "group": "oats",
+      "tags": [
+        "fruit",
+        "sweet"
+      ],
+      "grams": {
+        "oats": 90,
+        "banana": 150
+      },
+      "composition_checked": true
+    },
+    "oat_apple": {
+      "name": "Apple oats",
+      "slot": "breakfast",
+      "group": "oats",
+      "tags": [
+        "fruit",
+        "sweet"
+      ],
+      "grams": {
+        "oats": 100,
+        "apple": 170
+      },
+      "composition_checked": true
+    },
+    "millet_bowl": {
+      "name": "Millet and chickpeas",
+      "slot": "breakfast",
+      "group": "millet",
+      "tags": [
+        "savoury",
+        "legumes"
+      ],
+      "grams": {
+        "millet": 180,
+        "chana": 130,
+        "veg": 80
+      },
+      "composition_checked": true
+    },
+    "toast": {
+      "name": "Whole-wheat toast with peanuts and banana",
+      "slot": "breakfast",
+      "group": "bread",
+      "tags": [
+        "sweet"
+      ],
+      "grams": {
+        "bread": 100,
+        "nuts": 40,
+        "banana": 60
+      },
+      "composition_checked": true
+    },
+    "yoghurt": {
+      "name": "Curd with oats",
+      "slot": "breakfast",
+      "group": "oats",
+      "tags": [
+        "fruit"
+      ],
+      "grams": {
+        "curd": 200,
+        "oats": 80,
+        "banana": 100
+      },
+      "composition_checked": true
+    },
+    "snack": {
+      "name": "Fresh apricots and banana",
+      "slot": "breakfast",
+      "group": "fruit",
+      "tags": [
+        "fruit"
+      ],
+      "grams": {
+        "apricot": 90,
+        "banana": 110
+      },
+      "composition_checked": true
+    },
+    "dal_rice": {
+      "name": "Lentil rice bowl",
+      "slot": "lunch",
+      "group": "rice",
+      "tags": [
+        "legumes",
+        "savoury"
+      ],
+      "grams": {
+        "rice": 230,
+        "dal": 210,
+        "veg": 100,
+        "oil": 8
+      },
+      "composition_checked": true
+    },
+    "chana_millet": {
+      "name": "Chickpea millet bowl",
+      "slot": "lunch",
+      "group": "millet",
+      "tags": [
+        "legumes",
+        "savoury"
+      ],
+      "grams": {
+        "millet": 220,
+        "chana": 180,
+        "veg": 120,
+        "oil": 5
+      },
+      "composition_checked": true
+    },
+    "tofu_rice": {
+      "name": "Tofu rice bowl",
+      "slot": "lunch",
+      "group": "rice",
+      "tags": [
+        "savoury",
+        "soy"
+      ],
+      "grams": {
+        "rice": 230,
+        "tofu": 190,
+        "veg": 150,
+        "oil": 6
+      },
+      "composition_checked": true
+    },
+    "cottage_bowl": {
+      "name": "Cottage cheese and rice",
+      "slot": "lunch",
+      "group": "rice",
+      "tags": [
+        "savoury"
+      ],
+      "grams": {
+        "rice": 200,
+        "cottage": 120,
+        "veg": 100
+      },
+      "composition_checked": true
+    },
+    "chicken_bowl": {
+      "name": "Chicken and rice",
+      "slot": "lunch",
+      "group": "rice",
+      "tags": [
+        "savoury"
+      ],
+      "grams": {
+        "rice": 220,
+        "chicken": 160,
+        "veg": 130,
+        "oil": 6
+      },
+      "composition_checked": true
+    },
+    "spiced_dal": {
+      "name": "Turmeric lentils and rice",
+      "slot": "lunch",
+      "group": "rice",
+      "tags": [
+        "legumes"
+      ],
+      "grams": {
+        "rice": 240,
+        "dal": 240,
+        "spice": 10
+      },
+      "composition_checked": true
+    },
+    "millet_dal": {
+      "name": "Millet and lentils",
+      "slot": "dinner",
+      "group": "millet",
+      "tags": [
+        "legumes",
+        "savoury"
+      ],
+      "grams": {
+        "millet": 240,
+        "dal": 200,
+        "veg": 130,
+        "oil": 7
+      },
+      "composition_checked": true
+    },
+    "chana_rice": {
+      "name": "Chickpea rice",
+      "slot": "dinner",
+      "group": "rice",
+      "tags": [
+        "legumes",
+        "savoury"
+      ],
+      "grams": {
+        "rice": 210,
+        "chana": 160,
+        "veg": 150,
+        "oil": 7
+      },
+      "composition_checked": true
+    },
+    "tofu_toast": {
+      "name": "Tofu and carrot toast",
+      "slot": "dinner",
+      "group": "bread",
+      "tags": [
+        "soy",
+        "savoury"
+      ],
+      "grams": {
+        "bread": 150,
+        "tofu": 160,
+        "veg": 130
+      },
+      "composition_checked": true
+    },
+    "egg_rice": {
+      "name": "Egg rice",
+      "slot": "dinner",
+      "group": "rice",
+      "tags": [
+        "savoury"
+      ],
+      "grams": {
+        "egg": 180,
+        "rice": 230,
+        "veg": 110
+      },
+      "composition_checked": true
+    },
+    "sesame": {
+      "name": "Tahini rice with tofu",
+      "slot": "dinner",
+      "group": "rice",
+      "tags": [
+        "savoury"
+      ],
+      "grams": {
+        "rice": 230,
+        "sauce": 75,
+        "tofu": 150
+      },
+      "composition_checked": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "adult": true,
+    "synthetic": true,
+    "allergies": [],
+    "diet": "vegetarian",
+    "preferences": [
+      "fruit",
+      "legumes",
+      "toast"
+    ],
+    "recent": []
+  },
+  "daily_bounds": {
+    "kcal": {
+      "min": 1650,
+      "max": 1900
+    },
+    "protein_g": {
+      "min": 65
+    }
+  },
+  "top_k": 3,
+  "replace": {
+    "current": {
+      "breakfast": "oat_bowl",
+      "lunch": "dal_rice",
+      "dinner": "millet_dal"
+    },
+    "slot": "lunch",
+    "feedback": "disliked"
+  }
+}

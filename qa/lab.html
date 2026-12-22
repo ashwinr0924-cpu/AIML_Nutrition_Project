@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS15 | Preference lab</title>
+<style>
+body{margin:0;background:#f4f5ef;color:#153f37;font:16px/1.5 system-ui}
+main{max-width:1120px;margin:auto;padding:4vw}
+h1{font:normal clamp(36px,6vw,64px) Georgia;margin:12px 0}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,footer{justify-content:space-between}
+header{font:bold 13px system-ui;letter-spacing:1px}
+nav{border-block:1px solid #bdccc3;padding:16px 0}
+button,select{font:inherit;border:1px solid #a7bcb2;background:white;color:inherit;border-radius:8px;padding:7px 12px;cursor:pointer}
+button:hover,select:hover{background:#daf3d8}
+button:disabled{opacity:.5;cursor:default}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+article{background:white;border:1px solid #d4dfda;border-radius:16px;overflow:hidden}
+h2{font-size:18px;margin:0;padding:16px;background:#e2ebe6}
+article:first-child h2{background:#155648;color:white}
+div,footer{padding:14px 16px;border-top:1px solid #e3ebe6}
+small{display:block;color:#516860;margin-bottom:6px}
+strong{display:block;margin-bottom:4px}
+details{margin:24px 0}summary{cursor:pointer;font-weight:bold}
+</style>
+<main>
+<header>PS15 / MEMBER 02 <span>USDA SR LEGACY / TEST PROFILES · PROFESSIONAL REVIEW REQUIRED</span></header>
+<h1>Meal preference lab</h1>
+<p>The food values come from USDA records. Allergen absence is unverified, so the allergy scenario returns no drafts. Record a simulated reaction to a meal and watch the draft order change. Each click adds one observation wherever that meal appears.</p>
+<nav><label>Scenario <select id="scenario"></select></label>
+<button id="undo">Undo last</button><button id="reset">Reset feedback</button></nav>
+<p id="status" aria-live="polite"></p><section id="cards"></section>
+<details><summary>How the model learns</summary>
+<p>Each meal starts at 50%. The Bayesian estimate of liking is (likes + 1) / (observations + 2). Each meal contributes 6 × (estimate − 0.5) points to the original draft score. The weight is illustrative. Ties retain the original order.</p>
+<p>Only the supplied drafts compete. Feedback cannot change portions, exclusions or daily limits. Disliking a meal records taste only. Estimates have no clinical meaning. Changing scenarios or reloading clears all observations.</p></details>
+</main>
+<script>
+/*MODEL*/
+const results = /*DATA*/;
+const el = id => document.getElementById(id);
+const scenario = el("scenario");
+for (const key of Object.keys(results)) scenario.add(new Option(key,key));
+const eventsLog = [];
+function draw(){
+  const result = results[scenario.value];
+  const ranked = learn(result,eventsLog);
+  el("undo").disabled = el("reset").disabled = !eventsLog.length;
+  el("status").textContent = ranked.length ? ranked.length+" drafts · "+eventsLog.length+
+    " observations · Leading draft #"+(ranked[0].index+1) : result.status+" · "+result.message;
+  const cards = el("cards");
+  cards.replaceChildren();
+  function add(parent,tag,value){
+    const child=document.createElement(tag);
+    child.textContent=value;
+    parent.append(child);
+    return child;
+  }
+  for(const [i,row] of ranked.entries()){
+    const card=add(cards,"article","");
+    add(card,"h2",(i+1)+"  /  Draft #"+(row.index+1)+" · "+row.score.toFixed(2)+" pts");
+    const totals=row.plan.daily_totals;
+    add(card,"footer",totals.kcal+" kcal · "+totals.protein_g+" g protein");
+    for(const item of row.estimates){
+      const meal=result.screened_meals.find(m=>m.id===item.id);
+      const box=add(card,"div","");
+      add(box,"small",meal.slot.toUpperCase());
+      add(box,"strong",meal.name);
+      add(box,"small",Math.round(item.mean*100)+"% estimated liking · "+item.yes+" likes / "+item.no+" dislikes");
+      for(const like of [true,false]){
+        const button=add(box,"button",like?"Like":"Dislike");
+        button.setAttribute("aria-label",button.textContent+" "+meal.name);
+        button.onclick=()=>{eventsLog.push([item.id,like]);draw()};
+      }
+    }
+    add(card,"footer","Base "+row.plan.score.total+" · Feedback "+row.adjustment.toFixed(2));
+  }
+}
+scenario.onchange=el("reset").onclick=()=>{eventsLog.length=0;draw()};
+el("undo").onclick=()=>{eventsLog.pop();draw()};
+draw();
+</script></html>

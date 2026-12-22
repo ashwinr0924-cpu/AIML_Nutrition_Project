@@ -1,0 +1,65 @@
+{
+  "status": "CANDIDATE_GENERATED",
+  "review_required": true,
+  "catalogue_version": "USDA-SR-Legacy-2018-04",
+  "catalogue_synthetic": false,
+  "plans": [
+    {
+      "meals": {
+        "breakfast": "oat_bowl",
+        "lunch": "chana_millet",
+        "dinner": "millet_dal"
+      },
+      "daily_totals": {
+        "kcal": 1742.78,
+        "protein_g": 65.504,
+        "carbs_g": 314.238,
+        "fat_g": 28.835
+      },
+      "score": {
+        "meal_points": 12,
+        "variety_bonus": 2,
+        "total": 14
+      },
+      "explanation": "All supplied daily bounds passed. 12 meal points plus 2 variety points."
+    },
+    {
+      "meals": {
+        "breakfast": "oat_bowl",
+        "lunch": "spiced_dal",
+        "dinner": "millet_dal"
+      },
+      "daily_totals": {
+        "kcal": 1721.18,
+        "protein_g": 69.994,
+        "carbs_g": 325.578,
+        "fat_g": 18.666
+      },
+      "score": {
+        "meal_points": 10,
+        "variety_bonus": 4,
+        "total": 14
+      },
+      "explanation": "All supplied daily bounds passed. 10 meal points plus 4 variety points."
+    },
+    {
+      "meals": {
+        "breakfast": "oat_bowl",
+        "lunch": "tofu_rice",
+        "dinner": "millet_dal"
+      },
+      "daily_totals": {
+        "kcal": 1777.72,
+        "protein_g": 81.062,
+        "carbs_g": 285.347,
+        "fat_g": 40.239
+      },
+      "score": {
+        "meal_points": 6,
+        "variety_bonus": 4,
+        "total": 10
+      },
+      "explanation": "All supplied daily bounds passed. 6 meal points plus 4 variety points."
+    }
+  ]
+}

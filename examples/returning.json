@@ -1,0 +1,27 @@
+{
+  "profile": {
+    "adult": true,
+    "synthetic": true,
+    "allergies": [],
+    "diet": "vegan",
+    "preferences": [
+      "soy",
+      "savoury"
+    ],
+    "recent": [
+      "oat_bowl",
+      "dal_rice",
+      "millet_dal"
+    ]
+  },
+  "daily_bounds": {
+    "kcal": {
+      "min": 1650,
+      "max": 1900
+    },
+    "protein_g": {
+      "min": 65
+    }
+  },
+  "top_k": 3
+}

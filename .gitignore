@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pyc
+demo_results.json
+test_report.txt
+
+/.codex/
+/Member_2_Build/
+/Member_2_Release/
+/Member_2_USDA/
+.env
+.env.*
